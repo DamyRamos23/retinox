@@ -49,7 +49,9 @@ namespace Retinox.View
 
         private void btnPacientes_Click(object sender, RoutedEventArgs e)
         {
-            MessageBox.Show("btn pacientes");
+            var pacientesView = new PacientesView();
+            pacientesView.Show();
+            Close();
         }
 
         private void btnHistorial_Click(object sender, RoutedEventArgs e)

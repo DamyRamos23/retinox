@@ -73,5 +73,12 @@ namespace Retinox.View
                 txtNombreArchivo.Text = System.IO.Path.GetFileName(dlg.FileName);
             }
         }
+
+        private void btnNuevoPaciente_Click(object sender, RoutedEventArgs e)
+        {
+            var nuevoPacienteView = new NuevoPacienteView();
+            nuevoPacienteView.Show();
+            Close();
+        }
     }
 }
