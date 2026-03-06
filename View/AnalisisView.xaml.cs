@@ -59,7 +59,9 @@ namespace Retinox.View
 
         private void btnAdelante_Click(object sender, RoutedEventArgs e)
         {
-
+            var resultadoView = new ResultadoView();
+            resultadoView.Show();
+            Close();
         }
 
         private void btnCargarImagen_Click(object sender, RoutedEventArgs e)

@@ -56,7 +56,9 @@ namespace Retinox.View
 
         private void btnHistorial_Click(object sender, RoutedEventArgs e)
         {
-            MessageBox.Show("btn historial");
+            var historialView = new HistorialView();
+            historialView.Show();
+            Close();
         }
     }
 }

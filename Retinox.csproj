@@ -58,6 +58,9 @@
     <Compile Include="View\AnalisisView.xaml.cs">
       <DependentUpon>AnalisisView.xaml</DependentUpon>
     </Compile>
+    <Compile Include="View\HistorialView.xaml.cs">
+      <DependentUpon>HistorialView.xaml</DependentUpon>
+    </Compile>
     <Compile Include="View\InfoView.xaml.cs">
       <DependentUpon>InfoView.xaml</DependentUpon>
     </Compile>
@@ -69,6 +72,9 @@
     </Compile>
     <Compile Include="View\PacientesView.xaml.cs">
       <DependentUpon>PacientesView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="View\ResultadoView.xaml.cs">
+      <DependentUpon>ResultadoView.xaml</DependentUpon>
     </Compile>
     <Page Include="MainWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
@@ -86,6 +92,10 @@
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>
+    <Page Include="View\HistorialView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
     <Page Include="View\InfoView.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
@@ -99,6 +109,10 @@
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Include="View\PacientesView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="View\ResultadoView.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>

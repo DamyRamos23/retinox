@@ -41,13 +41,13 @@
                     <ComboBox x:Name="cmbNSS" Grid.Row="0" Grid.Column="1" Style="{StaticResource estiloComboBox}" Height="40"/>
 
                     <Label Grid.Row="1" Content="Nombre:" VerticalAlignment="Center" FontWeight="Bold"/>
-                    <TextBox Grid.Row="1" Grid.Column="1" Style="{StaticResource EstiloTextBoxBase}" Height="40" Text="N/A"/>
+                    <TextBox Grid.Row="1" Grid.Column="1" Style="{StaticResource EstiloTextBoxBase}" Height="40" IsReadOnly="True" Text="N/A"/>
 
                     <Label Grid.Row="2" Content="Edad:" VerticalAlignment="Center" FontWeight="Bold"/>
-                    <TextBox Grid.Row="2" Grid.Column="1" Style="{StaticResource EstiloTextBoxBase}" Height="40" Text="N/A"/>
+                    <TextBox Grid.Row="2" Grid.Column="1" Style="{StaticResource EstiloTextBoxBase}" Height="40" IsReadOnly="True" Text="N/A"/>
 
                     <Label Grid.Row="3" Content="Padecimiento:" VerticalAlignment="Center" FontWeight="Bold"/>
-                    <TextBox Grid.Row="3" Grid.Column="1" Style="{StaticResource EstiloTextBoxBase}" Height="40" Text="N/A"/>
+                    <TextBox Grid.Row="3" Grid.Column="1" Style="{StaticResource EstiloTextBoxBase}" Height="40" IsReadOnly="True" Text="N/A"/>
                 </Grid>
             </StackPanel>
 
